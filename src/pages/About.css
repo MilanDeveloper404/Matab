@@ -1,0 +1,50 @@
+.about-container {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  
+}
+
+.about-container h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #041538;
+}
+
+.about-container p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.about-highlights {
+  display: flex;
+  flex-wrap: wrap;              
+  justify-content: center;      
+  gap: 30px;                   
+  margin-top: 40px;
+  border-top: solid rgba(17, 17, 78, 0.767)  0.8px ;
+
+}
+
+.highlight {
+  background-color: #f4f4f4;
+  padding: 25px;
+  border-radius: 10px;
+  width: 230px;                
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  text-align: center;
+ margin-top: 25px;
+}
+
+.highlight h3 {
+  margin-bottom: 10px;
+  color: #041538;
+}
+
+.highlight p {
+  font-size: 16px;
+  color: #333;
+}
